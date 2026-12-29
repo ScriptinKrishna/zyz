@@ -1,0 +1,284 @@
+{
+  "state": {
+    "config": {
+      "recipientName": "Sweetheart",
+      "heroTitle": "HAPPY BIRTHDAY, MANYA!!! 🎀",
+      "heroMessage": "Welcome to our dreamy pink scrapbook—filled with a lots of beautiful memories and beautiful moments we spent together!!!!!",
+      "birthdayDate": "2027-01-05T00:00",
+      "forceCelebration": true,
+      "cursorSparkles": true,
+      "floatingAmbient": true,
+      "photoLayout": "polaroid",
+      "letterGreeting": "FOR MY CUTU MAGGIE💕",
+      "letterBody": "HAPPY BIRTHDAY TO MY CUTU SWEET HEART MANYAA I LOVE YOU DHER SARAAAA!!!❤️❤️\nThe day I just meet you, I lived those beautiful and precious moments with you tbh the best time of my life, you are the best part of my life.\nAll the sorrow and sadness I've been through was just disappeared when I met you I always love you my cutu  Maggie.\npls always stay with me MANYA  I promise we'll live a beautiful life together.\nAt the last I just want to say I love you and happy birthday sweetheart.❣️",
+      "letterSignature": "Forever yours, I WILL ALWAYS LOVE YOU💕",
+      "bgBlobId": "blob_1797606584835_wuuwxx",
+      "bgFit": "contain",
+      "bgPosition": "center center"
+    },
+    "photoAlbums": [
+      {
+        "id": "album_dates",
+        "name": "Cute Dates 💕"
+      }
+    ],
+    "photos": [
+      {
+        "id": "photo_1797605270716_sfvfzs",
+        "caption": "Polaroid Selfie 🎀",
+        "date": "18 Dec 2026",
+        "description": "Snapped in the Kawaii Photo Booth 📷",
+        "albumId": "album_dates",
+        "sticker": "bow",
+        "frame": "classic",
+        "blobId": "blob_1797605270714_aj2hu6",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872159_ljxp3w",
+        "caption": "❤️",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "flower",
+        "frame": "gingham",
+        "blobId": "blob_1797604872157_o1qgsb",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872157_2zjfla",
+        "caption": "💕",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "kitty",
+        "frame": "dream",
+        "blobId": "blob_1797604872156_v2z0kl",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872156_usvjaf",
+        "caption": "👩‍❤️‍👨",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "heart",
+        "frame": "lace",
+        "blobId": "blob_1797604872155_yicq4k",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872155_hs393x",
+        "caption": "❣️",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "strawberry",
+        "frame": "classic",
+        "blobId": "blob_1797604872154_qdpxl8",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872154_j1zudd",
+        "caption": "💞",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "sparkle",
+        "frame": "ribbon",
+        "blobId": "blob_1797604872151_7xmil1",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872151_ghd5hj",
+        "caption": "💝",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "cherry",
+        "frame": "gingham",
+        "blobId": "blob_1797604872150_hheorv",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872150_ufjm76",
+        "caption": "💘",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "bow",
+        "frame": "dream",
+        "blobId": "blob_1797604872148_ta5fkd",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872148_besobv",
+        "caption": "💓",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "flower",
+        "frame": "lace",
+        "blobId": "blob_1797604872147_nbigk8",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872147_6k1tws",
+        "caption": "💖",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "kitty",
+        "frame": "classic",
+        "blobId": "blob_1797604872146_qmypgz",
+        "isSample": false
+      },
+      {
+        "id": "photo_1797604872146_ad9g5k",
+        "caption": "😘",
+        "date": "18 Dec 2026",
+        "description": "",
+        "albumId": "album_dates",
+        "sticker": "heart",
+        "frame": "ribbon",
+        "blobId": "blob_1797604872140_8ojksj",
+        "isSample": false
+      }
+    ],
+    "videoCategories": [
+      {
+        "id": "vcat_wishes",
+        "name": "Birthday Wishes 🎂"
+      }
+    ],
+    "videos": [
+      {
+        "id": "video_1797605727645_728pll",
+        "title": "👩‍❤️‍👨",
+        "caption": "A special video memory 💕",
+        "description": "",
+        "categoryId": "vcat_wishes",
+        "date": "5 dec 2026",
+        "theme": "cinema",
+        "sourceType": "upload",
+        "videoBlobId": "blob_1797605723618_sqxwck",
+        "thumbBlobId": "blob_1797605766300_7ckykz",
+        "thumbDataUri": "",
+        "isSample": false
+      },
+      {
+        "id": "video_1797605043318_gg4h8d",
+        "title": "happy birthday Maggie",
+        "caption": "A special video memory 💕",
+        "description": "",
+        "categoryId": "vcat_wishes",
+        "date": "",
+        "theme": "cinema",
+        "sourceType": "upload",
+        "videoBlobId": "blob_1797605039311_jhrxxt",
+        "thumbBlobId": "blob_1797605099654_9nmhon",
+        "thumbDataUri": "",
+        "isSample": false
+      }
+    ],
+    "tracks": [
+      {
+        "id": "stream_1797543890427_7ev7up",
+        "title": "ILY",
+        "subtitle": "Apple Music",
+        "sourceType": "apple",
+        "embedUrl": "https://embed.music.apple.com/in/album/lovers-rock/1623929720?i=1623929730",
+        "embedHeight": 175,
+        "themeMood": "dreamy"
+      },
+      {
+        "id": "stream_1797544033663_ye3uaz",
+        "title": "I WILL ALWAYS LOVE YOU😘",
+        "subtitle": "Apple Music",
+        "sourceType": "apple",
+        "embedUrl": "https://embed.music.apple.com/in/album/made-in-japan/1460406579?i=1460407021",
+        "embedHeight": 175,
+        "themeMood": "default"
+      },
+      {
+        "id": "stream_1797544112330_utz068",
+        "title": "LOVE YOU DHER SARA💕",
+        "subtitle": "Apple Music",
+        "sourceType": "apple",
+        "embedUrl": "https://embed.music.apple.com/in/album/i-love-you-unplugged/1121693790?i=1121694035",
+        "embedHeight": 175,
+        "themeMood": "dreamy"
+      },
+      {
+        "id": "stream_1797544201328_ei8qho",
+        "title": "BUTTERFLIES🦋",
+        "subtitle": "Apple Music",
+        "sourceType": "apple",
+        "embedUrl": "https://embed.music.apple.com/in/album/titli/1115905425?i=1115905448",
+        "embedHeight": 175,
+        "themeMood": "romantic"
+      },
+      {
+        "id": "stream_1797545616793_3al4ro",
+        "title": "❤️",
+        "subtitle": "Spotify",
+        "sourceType": "spotify",
+        "embedUrl": "https://open.spotify.com/embed/track/04y4IqZt14y7k7pXYE19Zy?utm_source=generator",
+        "embedHeight": 152,
+        "themeMood": "romantic"
+      }
+    ],
+    "notes": [
+      {
+        "id": "note_1",
+        "title": "Why You're My Favorite 🎀",
+        "body": "Your smile instantly heals me when I was at my lowest part I found you I am genuinely grateful to god.",
+        "paper": "blush",
+        "sticker": "bow",
+        "author": "Forever Your Fan 💕"
+      },
+      {
+        "id": "note_2",
+        "title": "Birthday Promise 🌸",
+        "body": "we have to spend a lot of time together and have to make so many promises and have to do alot of crazy things.",
+        "paper": "cream",
+        "sticker": "cherry",
+        "author": "With All My Heart 🍒"
+      },
+      {
+        "id": "note_3",
+        "title": "100% Pure Sunshine ✨",
+        "body": "Thank you for being kind, funny , and mine.\nI promise you'll have my everything ,my love❣️",
+        "paper": "gingham",
+        "sticker": "kitty",
+        "author": "Always & Forever 🐱"
+      },
+      {
+        "id": "note_4",
+        "title": "Make A Big Wish! 🍓",
+        "body": "i don't want any thing from you but just be always my Maggie and stay with me rest we will earn together and achieve",
+        "paper": "lavender",
+        "sticker": "strawberry",
+        "author": "Your Scrapbook 💌"
+      }
+    ],
+    "places": []
+  },
+  "mediaMap": {
+    "blob_1797605270714_aj2hu6": "media/blob_1797605270714_aj2hu6.png",
+    "blob_1797604872157_o1qgsb": "media/blob_1797604872157_o1qgsb.jpg",
+    "blob_1797604872156_v2z0kl": "media/blob_1797604872156_v2z0kl.jpg",
+    "blob_1797604872155_yicq4k": "media/blob_1797604872155_yicq4k.jpg",
+    "blob_1797604872154_qdpxl8": "media/blob_1797604872154_qdpxl8.jpg",
+    "blob_1797604872151_7xmil1": "media/blob_1797604872151_7xmil1.jpg",
+    "blob_1797604872150_hheorv": "media/blob_1797604872150_hheorv.jpg",
+    "blob_1797604872148_ta5fkd": "media/blob_1797604872148_ta5fkd.jpg",
+    "blob_1797604872147_nbigk8": "media/blob_1797604872147_nbigk8.jpg",
+    "blob_1797604872146_qmypgz": "media/blob_1797604872146_qmypgz.jpg",
+    "blob_1797604872140_8ojksj": "media/blob_1797604872140_8ojksj.jpg",
+    "blob_1797605766300_7ckykz": "media/blob_1797605766300_7ckykz.jpg",
+    "blob_1797605723618_sqxwck": "media/blob_1797605723618_sqxwck.mp4",
+    "blob_1797605099654_9nmhon": "media/blob_1797605099654_9nmhon.jpg",
+    "blob_1797605039311_jhrxxt": "media/blob_1797605039311_jhrxxt.mp4"
+  }
+}

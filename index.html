@@ -1,0 +1,2527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday! 🎀 Dreamy Hello Kitty Scrapbook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=3" />
+  </head>
+  <body>
+    <!-- Heart Welcome Gate -->
+    <div
+      id="heartGate"
+      class="heart-gate"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Open birthday surprise"
+    >
+      <div class="heart-gate-card">
+        <span class="heart-gate-eyebrow">🎀 A Special Surprise</span>
+        <h2 class="heart-gate-title">For My Favorite Person</h2>
+        <button
+          id="heartGateBtn"
+          class="heart-gate-btn"
+          type="button"
+          aria-label="Open website"
+        >
+          <span class="heart-icon">💗</span>
+        </button>
+        <p class="heart-gate-hint">Tap the heart to open</p>
+      </div>
+    </div>
+
+    <!-- Ambient Floating Layer & Cursor Effects Canvas -->
+    <div id="ambientLayer" class="ambient-layer" aria-hidden="true"></div>
+    <canvas
+      id="effectsCanvas"
+      class="effects-canvas"
+      aria-hidden="true"
+    ></canvas>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+    <!-- Top Navigation -->
+    <header class="top-nav" id="topNav">
+      <div class="top-nav-inner">
+        <a href="#welcome" class="brand-pill" aria-label="Scroll to top">
+          <span class="brand-bow" aria-hidden="true">
+            <svg viewBox="0 0 64 44" width="32" height="22">
+              <path
+                d="M32 22 C20 6, 4 6, 6 22 C4 38, 20 38, 32 22 Z"
+                fill="#FF5C8A"
+                stroke="#D9386A"
+                stroke-width="2.5"
+              />
+              <path
+                d="M32 22 C44 6, 60 6, 58 22 C60 38, 44 38, 32 22 Z"
+                fill="#FF5C8A"
+                stroke="#D9386A"
+                stroke-width="2.5"
+              />
+              <circle
+                cx="32"
+                cy="22"
+                r="7.5"
+                fill="#FF85A9"
+                stroke="#D9386A"
+                stroke-width="2.5"
+              />
+              <circle cx="15" cy="18" r="2.5" fill="#FFE6F0" opacity="0.8" />
+              <circle cx="49" cy="18" r="2.5" fill="#FFE6F0" opacity="0.8" />
+            </svg>
+          </span>
+          <span class="brand-text"
+            ><span id="navRecipientName">Sweetheart</span>'s Day</span
+          >
+        </a>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          🎀 Menu
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Scrapbook sections">
+          <a href="#welcome" class="nav-link active">🎀 Welcome</a>
+          <a href="#letter" class="nav-link">💌 Letter</a>
+          <a href="#memories" class="nav-link">📸 Memories</a>
+          <a href="#videos" class="nav-link">🎬 Videos</a>
+          <a href="#music" class="nav-link">🎵 Music</a>
+          <a href="#notes" class="nav-link">✨ Notes</a>
+          <a href="#photobooth" class="nav-link">📷 Booth</a>
+          <a href="#places" class="nav-link">📍 Places</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            id="openSettingsBtn"
+            class="pill-btn pill-btn-primary"
+            type="button"
+            title="Theme, birthday details & backup"
+          >
+            ⚙️ Setup
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==========================================
+         SECTION 1: WELCOME / LANDING PAGE
+         ========================================== -->
+      <section id="welcome" class="hero-section">
+        <!-- Floating Decorative Clouds -->
+        <div class="hero-clouds" aria-hidden="true">
+          <svg class="cloud cloud-1" viewBox="0 0 180 90">
+            <path
+              d="M30 70 H145 C162 70 172 58 170 44 C168 31 156 24 143 27 C137 11 118 4 100 10 C87 2 64 5 55 21 C40 19 25 28 22 42 C10 46 8 68 30 70 Z"
+              fill="#FFFFFF"
+              opacity="0.85"
+            />
+          </svg>
+          <svg class="cloud cloud-2" viewBox="0 0 180 90">
+            <path
+              d="M30 70 H145 C162 70 172 58 170 44 C168 31 156 24 143 27 C137 11 118 4 100 10 C87 2 64 5 55 21 C40 19 25 28 22 42 C10 46 8 68 30 70 Z"
+              fill="#FFFFFF"
+              opacity="0.75"
+            />
+          </svg>
+        </div>
+
+        <div class="container hero-container">
+          <!-- Kawaii Mascot & Header Card -->
+          <div class="hero-card scrapbook-card">
+            <div class="washi-tape washi-top-left" aria-hidden="true"></div>
+            <div class="washi-tape washi-top-right" aria-hidden="true"></div>
+
+            <!-- Corner Cherries & Bow Doodles -->
+            <div class="corner-doodle doodle-left" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="54" height="54">
+                <path
+                  d="M24 38 Q32 14 42 10 Q38 24 44 38"
+                  fill="none"
+                  stroke="#6BBF7B"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M40 10 Q52 6 54 16 Q44 18 40 10 Z"
+                  fill="#7ED48E"
+                  stroke="#53A663"
+                  stroke-width="1.5"
+                />
+                <circle
+                  cx="21"
+                  cy="44"
+                  r="10"
+                  fill="#FF4778"
+                  stroke="#D92B5A"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="44"
+                  cy="45"
+                  r="10"
+                  fill="#FF5C8A"
+                  stroke="#D92B5A"
+                  stroke-width="2"
+                />
+                <circle cx="18" cy="40" r="2.5" fill="#FFD6E8" />
+                <circle cx="41" cy="41" r="2.5" fill="#FFD6E8" />
+              </svg>
+            </div>
+            <div class="corner-doodle doodle-right" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="54" height="54">
+                <path
+                  d="M32 12 L37 25 L51 25 L40 34 L44 48 L32 39 L20 48 L24 34 L13 25 L27 25 Z"
+                  fill="#FFE082"
+                  stroke="#F4B400"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <circle cx="14" cy="14" r="4" fill="#FFB6D5" />
+                <circle cx="52" cy="50" r="3" fill="#FF85A9" />
+              </svg>
+            </div>
+
+            <!-- Original Kawaii Kitty-Inspired Illustration -->
+            <div class="kitty-mascot-wrap">
+              <svg
+                class="kitty-mascot"
+                viewBox="0 0 220 190"
+                role="img"
+                aria-label="Cute kawaii kitty mascot with pink bow"
+              >
+                <!-- Soft aura -->
+                <circle
+                  cx="110"
+                  cy="105"
+                  r="76"
+                  fill="#FFE6F0"
+                  opacity="0.65"
+                />
+                <!-- Heart Balloon -->
+                <path
+                  d="M174 88 Q166 120 156 135"
+                  fill="none"
+                  stroke="#FF85A9"
+                  stroke-width="2.5"
+                  stroke-dasharray="4 3"
+                />
+                <path
+                  d="M176 44 C176 34, 190 34, 190 45 C190 56, 176 66, 176 66 C176 66, 162 56, 162 45 C162 34, 176 34, 176 44 Z"
+                  fill="#FF4778"
+                  stroke="#D92B5A"
+                  stroke-width="2"
+                />
+                <circle cx="171" cy="42" r="2.5" fill="#FFD6E8" />
+                <!-- Kitty Ears -->
+                <path
+                  d="M52 74 L44 26 Q42 18 52 22 L84 48 Z"
+                  fill="#FFFFFF"
+                  stroke="#5A2D42"
+                  stroke-width="3.5"
+                  stroke-linejoin="round"
+                />
+                <path d="M56 64 L51 32 L76 50 Z" fill="#FFB6D5" />
+                <path
+                  d="M168 74 L176 26 Q178 18 168 22 L136 48 Z"
+                  fill="#FFFFFF"
+                  stroke="#5A2D42"
+                  stroke-width="3.5"
+                  stroke-linejoin="round"
+                />
+                <path d="M164 64 L169 32 L144 50 Z" fill="#FFB6D5" />
+                <!-- Kitty Head -->
+                <ellipse
+                  cx="110"
+                  cy="100"
+                  rx="64"
+                  ry="50"
+                  fill="#FFFFFF"
+                  stroke="#5A2D42"
+                  stroke-width="3.5"
+                />
+                <!-- Little Paws Holding Heart -->
+                <ellipse
+                  cx="78"
+                  cy="152"
+                  rx="16"
+                  ry="12"
+                  fill="#FFFFFF"
+                  stroke="#5A2D42"
+                  stroke-width="3"
+                />
+                <ellipse
+                  cx="142"
+                  cy="152"
+                  rx="16"
+                  ry="12"
+                  fill="#FFFFFF"
+                  stroke="#5A2D42"
+                  stroke-width="3"
+                />
+                <path
+                  d="M110 142 C110 135, 122 135, 122 144 C122 153, 110 162, 110 162 C110 162, 98 153, 98 144 C98 135, 110 135, 110 142 Z"
+                  fill="#FF5C8A"
+                  stroke="#D9386A"
+                  stroke-width="2"
+                />
+                <!-- Rosy Cheeks -->
+                <ellipse
+                  cx="70"
+                  cy="109"
+                  rx="10"
+                  ry="6"
+                  fill="#FFB6D5"
+                  opacity="0.8"
+                />
+                <ellipse
+                  cx="150"
+                  cy="109"
+                  rx="10"
+                  ry="6"
+                  fill="#FFB6D5"
+                  opacity="0.8"
+                />
+                <!-- Eyes -->
+                <ellipse
+                  class="kitty-eye"
+                  cx="80"
+                  cy="96"
+                  rx="5.5"
+                  ry="7.5"
+                  fill="#4A2236"
+                />
+                <circle cx="78.5" cy="93.5" r="2" fill="#FFFFFF" />
+                <ellipse
+                  class="kitty-eye"
+                  cx="140"
+                  cy="96"
+                  rx="5.5"
+                  ry="7.5"
+                  fill="#4A2236"
+                />
+                <circle cx="138.5" cy="93.5" r="2" fill="#FFFFFF" />
+                <!-- Cute Golden Nose -->
+                <ellipse
+                  cx="110"
+                  cy="105"
+                  rx="6.5"
+                  ry="4.5"
+                  fill="#FFD166"
+                  stroke="#E0A100"
+                  stroke-width="1.5"
+                />
+                <!-- Cute Smile -->
+                <path
+                  d="M103 113 Q106.5 117 110 112 Q113.5 117 117 113"
+                  fill="none"
+                  stroke="#5A2D42"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                />
+                <!-- Whiskers -->
+                <g stroke="#5A2D42" stroke-width="2.5" stroke-linecap="round">
+                  <line x1="36" y1="88" x2="56" y2="92" />
+                  <line x1="33" y1="101" x2="55" y2="101" />
+                  <line x1="37" y1="114" x2="57" y2="110" />
+                  <line x1="184" y1="88" x2="164" y2="92" />
+                  <line x1="187" y1="101" x2="165" y2="101" />
+                  <line x1="183" y1="114" x2="163" y2="110" />
+                </g>
+                <!-- Signature Puffy Pink Bow -->
+                <g transform="translate(148, 52) rotate(18)">
+                  <path
+                    d="M0 0 C-14 -18, -32 -14, -28 2 C-32 18, -14 20, 0 0 Z"
+                    fill="#FF4778"
+                    stroke="#5A2D42"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M0 0 C14 -18, 32 -14, 28 2 C32 18, 14 20, 0 0 Z"
+                    fill="#FF4778"
+                    stroke="#5A2D42"
+                    stroke-width="3"
+                  />
+                  <circle
+                    cx="0"
+                    cy="0"
+                    r="8.5"
+                    fill="#FF85A9"
+                    stroke="#5A2D42"
+                    stroke-width="3"
+                  />
+                  <circle cx="-15" cy="-4" r="3" fill="#FFD6E8" />
+                  <circle cx="15" cy="-4" r="3" fill="#FFD6E8" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Recipient Ribbon Badge -->
+            <div class="recipient-ribbon-wrap">
+              <span class="recipient-ribbon">
+                For My Dearest
+                <strong id="heroRecipientName">Sweetheart</strong> 💕
+              </span>
+              <button
+                class="inline-edit-chip customize-visible"
+                id="editHeroQuickBtn"
+                type="button"
+                title="Edit name, heading & birthday message"
+              >
+                ✏️ Edit Welcome
+              </button>
+            </div>
+
+            <h1 class="hero-title" id="heroTitle">
+              HAPPY BIRTHDAY, MY FAVORITE PERSON! 🎀
+            </h1>
+            <p class="hero-subtitle" id="heroMessage">
+              Welcome to our little pink dreamland scrapbook—filled with all our
+              favorite photos, videos, sweet songs, and endless love made just
+              for you!
+            </p>
+
+            <!-- Countdown / Birthday Celebration Widget -->
+            <div class="celebration-box" id="celebrationBox">
+              <div class="celebration-header">
+                <span class="celebration-label" id="countdownStatusLabel"
+                  >✨ Counting Down to Your Special Moment ✨</span
+                >
+                <div class="celebration-toggles">
+                  <button
+                    id="toggleCelebrationModeBtn"
+                    class="mini-pill-btn"
+                    type="button"
+                  >
+                    🎉 Celebrate Now!
+                  </button>
+                  <button
+                    id="editBirthdayDateBtn"
+                    class="mini-pill-btn customize-visible"
+                    type="button"
+                  >
+                    📅 Set Date
+                  </button>
+                </div>
+              </div>
+
+              <div class="countdown-grid" id="countdownGrid">
+                <div class="countdown-tile">
+                  <span class="countdown-num" id="cdDays">00</span>
+                  <span class="countdown-unit">Days</span>
+                </div>
+                <div class="countdown-tile">
+                  <span class="countdown-num" id="cdHours">00</span>
+                  <span class="countdown-unit">Hours</span>
+                </div>
+                <div class="countdown-tile">
+                  <span class="countdown-num" id="cdMinutes">00</span>
+                  <span class="countdown-unit">Mins</span>
+                </div>
+                <div class="countdown-tile">
+                  <span class="countdown-num" id="cdSeconds">00</span>
+                  <span class="countdown-unit">Secs</span>
+                </div>
+              </div>
+
+              <div
+                class="celebration-active-banner hidden"
+                id="celebrationBanner"
+              >
+                <p class="celebration-cheer">
+                  🎂💖 IT'S YOUR BIRTHDAY CELEBRATION! MAKE EVERY WISH COME
+                  TRUE! 💖🎂
+                </p>
+                <!-- <button
+                  id="burstConfettiBtn"
+                  class="pill-btn pill-btn-soft"
+                  type="button"
+                >
+                  🎊 Shower Confetti & Hearts
+                </button> -->
+              </div>
+            </div>
+
+            <!-- Interactive Animated Birthday Cake -->
+            <div class="cake-stage" id="cakeStage">
+              <p class="cake-hint" id="cakeHint">
+                🕯️ Click the candles or blow them out to make a birthday wish!
+              </p>
+              <div class="cake-svg-wrap" id="birthdayCake">
+                <svg
+                  class="cake-svg"
+                  viewBox="0 0 320 265"
+                  role="img"
+                  aria-label="Animated pink birthday cake with glowing candles"
+                >
+                  <!-- Cake Plate -->
+                  <ellipse
+                    cx="160"
+                    cy="242"
+                    rx="128"
+                    ry="16"
+                    fill="#FFE6F0"
+                    stroke="#FFB6D5"
+                    stroke-width="3"
+                  />
+                  <ellipse
+                    cx="160"
+                    cy="237"
+                    rx="112"
+                    ry="11"
+                    fill="#FFFFFF"
+                    stroke="#FFD6E8"
+                    stroke-width="2"
+                  />
+
+                  <!-- Bottom Tier -->
+                  <rect
+                    x="64"
+                    y="168"
+                    width="192"
+                    height="68"
+                    rx="18"
+                    fill="#FFB6D5"
+                    stroke="#FF85A9"
+                    stroke-width="3"
+                  />
+                  <!-- Bottom Frosting Drips -->
+                  <path
+                    d="M64 176 Q80 198 96 178 Q112 204 128 178 Q144 200 160 178 Q176 202 192 178 Q208 198 224 178 Q240 196 256 176 L256 168 Q256 158 242 158 L78 158 Q64 158 64 168 Z"
+                    fill="#FFFDF9"
+                    stroke="#FFD6E8"
+                    stroke-width="2"
+                  />
+                  <!-- Sprinkles on Bottom Tier -->
+                  <circle cx="94" cy="212" r="4" fill="#FFFDF9" />
+                  <circle cx="122" cy="222" r="3.5" fill="#FF4778" />
+                  <circle cx="198" cy="220" r="3.5" fill="#FF4778" />
+                  <circle cx="226" cy="211" r="4" fill="#FFFDF9" />
+
+                  <!-- Front Ribbon Bow on Cake -->
+                  <g transform="translate(160, 210)">
+                    <path
+                      d="M0 0 C-14 -14, -28 -10, -24 2 C-28 14, -14 14, 0 0 Z"
+                      fill="#FF4778"
+                      stroke="#D92B5A"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M0 0 C14 -14, 28 -10, 24 2 C28 14, 14 14, 0 0 Z"
+                      fill="#FF4778"
+                      stroke="#D92B5A"
+                      stroke-width="2"
+                    />
+                    <circle
+                      cx="0"
+                      cy="0"
+                      r="6"
+                      fill="#FF85A9"
+                      stroke="#D92B5A"
+                      stroke-width="2"
+                    />
+                  </g>
+
+                  <!-- Top Tier -->
+                  <rect
+                    x="92"
+                    y="106"
+                    width="136"
+                    height="58"
+                    rx="16"
+                    fill="#FFD6E8"
+                    stroke="#FF85A9"
+                    stroke-width="3"
+                  />
+                  <!-- Top Frosting Drips -->
+                  <path
+                    d="M92 114 Q106 134 120 116 Q134 138 148 116 Q160 136 172 116 Q186 138 200 116 Q214 134 228 114 L228 106 Q228 96 216 96 L104 96 Q92 96 92 106 Z"
+                    fill="#FFFFFF"
+                    stroke="#FFB6D5"
+                    stroke-width="2"
+                  />
+                  <!-- Strawberries / Cherries -->
+                  <circle
+                    cx="105"
+                    cy="96"
+                    r="7.5"
+                    fill="#FF4778"
+                    stroke="#D92B5A"
+                    stroke-width="1.5"
+                  />
+                  <circle
+                    cx="215"
+                    cy="96"
+                    r="7.5"
+                    fill="#FF4778"
+                    stroke="#D92B5A"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="103" cy="94" r="2" fill="#FFE6F0" />
+                  <circle cx="213" cy="94" r="2" fill="#FFE6F0" />
+
+                  <!-- 5 Interactive Candles -->
+                  <g
+                    class="cake-candle lit"
+                    data-candle="0"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Birthday candle 1"
+                  >
+                    <rect
+                      x="112"
+                      y="64"
+                      width="10"
+                      height="34"
+                      rx="4"
+                      fill="#FFFDF9"
+                      stroke="#FF85A9"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M112 74 L122 70 M112 84 L122 80"
+                      stroke="#FFB6D5"
+                      stroke-width="2.5"
+                    />
+                    <ellipse
+                      class="flame-glow"
+                      cx="117"
+                      cy="52"
+                      rx="11"
+                      ry="14"
+                      fill="#FFD166"
+                      opacity="0.35"
+                    />
+                    <path
+                      class="flame"
+                      d="M117 38 C123 47, 123 58, 117 60 C111 58, 111 47, 117 38 Z"
+                      fill="#FF9F1C"
+                    />
+                    <path
+                      class="flame-core"
+                      d="M117 45 C120 50, 120 57, 117 58 C114 57, 114 50, 117 45 Z"
+                      fill="#FFF3B0"
+                    />
+                    <circle
+                      class="smoke-puff"
+                      cx="117"
+                      cy="48"
+                      r="5"
+                      fill="#FFE6F0"
+                      opacity="0"
+                    />
+                  </g>
+                  <g
+                    class="cake-candle lit"
+                    data-candle="1"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Birthday candle 2"
+                  >
+                    <rect
+                      x="134"
+                      y="58"
+                      width="10"
+                      height="40"
+                      rx="4"
+                      fill="#FFE6F0"
+                      stroke="#FF85A9"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M134 68 L144 64 M134 78 L144 74 M134 88 L144 84"
+                      stroke="#FF5C8A"
+                      stroke-width="2.5"
+                    />
+                    <ellipse
+                      class="flame-glow"
+                      cx="139"
+                      cy="46"
+                      rx="11"
+                      ry="14"
+                      fill="#FFD166"
+                      opacity="0.35"
+                    />
+                    <path
+                      class="flame"
+                      d="M139 32 C145 41, 145 52, 139 54 C133 52, 133 41, 139 32 Z"
+                      fill="#FF9F1C"
+                    />
+                    <path
+                      class="flame-core"
+                      d="M139 39 C142 44, 142 51, 139 52 C136 51, 136 44, 139 39 Z"
+                      fill="#FFF3B0"
+                    />
+                    <circle
+                      class="smoke-puff"
+                      cx="139"
+                      cy="42"
+                      r="5"
+                      fill="#FFE6F0"
+                      opacity="0"
+                    />
+                  </g>
+                  <g
+                    class="cake-candle lit"
+                    data-candle="2"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Birthday candle 3"
+                  >
+                    <rect
+                      x="155"
+                      y="52"
+                      width="10"
+                      height="46"
+                      rx="4"
+                      fill="#FFFDF9"
+                      stroke="#FF5C8A"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M155 62 L165 58 M155 72 L165 68 M155 82 L165 78"
+                      stroke="#FF85A9"
+                      stroke-width="2.5"
+                    />
+                    <ellipse
+                      class="flame-glow"
+                      cx="160"
+                      cy="40"
+                      rx="12"
+                      ry="15"
+                      fill="#FFD166"
+                      opacity="0.4"
+                    />
+                    <path
+                      class="flame"
+                      d="M160 25 C166 35, 166 46, 160 48 C154 46, 154 35, 160 25 Z"
+                      fill="#FF9F1C"
+                    />
+                    <path
+                      class="flame-core"
+                      d="M160 32 C163 38, 163 45, 160 46 C157 45, 157 38, 160 32 Z"
+                      fill="#FFF3B0"
+                    />
+                    <circle
+                      class="smoke-puff"
+                      cx="160"
+                      cy="36"
+                      r="5"
+                      fill="#FFE6F0"
+                      opacity="0"
+                    />
+                  </g>
+                  <g
+                    class="cake-candle lit"
+                    data-candle="3"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Birthday candle 4"
+                  >
+                    <rect
+                      x="176"
+                      y="58"
+                      width="10"
+                      height="40"
+                      rx="4"
+                      fill="#FFE6F0"
+                      stroke="#FF85A9"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M176 68 L186 64 M176 78 L186 74 M176 88 L186 84"
+                      stroke="#FF5C8A"
+                      stroke-width="2.5"
+                    />
+                    <ellipse
+                      class="flame-glow"
+                      cx="181"
+                      cy="46"
+                      rx="11"
+                      ry="14"
+                      fill="#FFD166"
+                      opacity="0.35"
+                    />
+                    <path
+                      class="flame"
+                      d="M181 32 C187 41, 187 52, 181 54 C175 52, 175 41, 181 32 Z"
+                      fill="#FF9F1C"
+                    />
+                    <path
+                      class="flame-core"
+                      d="M181 39 C184 44, 184 51, 181 52 C178 51, 178 44, 181 39 Z"
+                      fill="#FFF3B0"
+                    />
+                    <circle
+                      class="smoke-puff"
+                      cx="181"
+                      cy="42"
+                      r="5"
+                      fill="#FFE6F0"
+                      opacity="0"
+                    />
+                  </g>
+                  <g
+                    class="cake-candle lit"
+                    data-candle="4"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Birthday candle 5"
+                  >
+                    <rect
+                      x="198"
+                      y="64"
+                      width="10"
+                      height="34"
+                      rx="4"
+                      fill="#FFFDF9"
+                      stroke="#FF85A9"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M198 74 L208 70 M198 84 L208 80"
+                      stroke="#FFB6D5"
+                      stroke-width="2.5"
+                    />
+                    <ellipse
+                      class="flame-glow"
+                      cx="203"
+                      cy="52"
+                      rx="11"
+                      ry="14"
+                      fill="#FFD166"
+                      opacity="0.35"
+                    />
+                    <path
+                      class="flame"
+                      d="M203 38 C209 47, 209 58, 203 60 C197 58, 197 47, 203 38 Z"
+                      fill="#FF9F1C"
+                    />
+                    <path
+                      class="flame-core"
+                      d="M203 45 C206 50, 206 57, 203 58 C200 57, 200 50, 203 45 Z"
+                      fill="#FFF3B0"
+                    />
+                    <circle
+                      class="smoke-puff"
+                      cx="203"
+                      cy="48"
+                      r="5"
+                      fill="#FFE6F0"
+                      opacity="0"
+                    />
+                  </g>
+                </svg>
+              </div>
+              <div class="cake-actions">
+                <button
+                  id="blowCandlesBtn"
+                  class="pill-btn pill-btn-soft"
+                  type="button"
+                >
+                  🌬️ Blow Out Candles
+                </button>
+                <button
+                  id="relightCandlesBtn"
+                  class="pill-btn pill-btn-outline hidden"
+                  type="button"
+                >
+                  🕯️ Relight Candles
+                </button>
+              </div>
+              <p class="wish-banner hidden" id="wishBanner">
+                ✨ Your birthday wish is sealed with love &amp; stardust! ✨
+              </p>
+            </div>
+
+            <!-- Primary CTA -->
+            <div class="hero-cta-wrap">
+              <button
+                id="openSurpriseBtn"
+                class="surprise-cta-btn"
+                type="button"
+              >
+                <span class="btn-sparkle" aria-hidden="true">✨</span>
+                OPEN YOUR SURPRISE 💗
+                <span class="btn-sparkle" aria-hidden="true">🎀</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cute Ribbon Divider -->
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>🍓</span><span>🎀</span><span>💖</span><span>🌸</span
+        ><span>✨</span><span>🎀</span><span>🍒</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 2: BIRTHDAY ENVELOPE & LETTER
+         ========================================== -->
+      <section id="letter" class="section letter-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow"
+              >💌 Sealed With A Kiss &amp; A Pink Bow</span
+            >
+            <h2 class="section-title">A Special Birthday Letter For You</h2>
+            <p class="section-desc">
+              Tap the cute envelope below to open your personal letter—and
+              customize every word anytime!
+            </p>
+          </div>
+
+          <div class="envelope-stage">
+            <div class="envelope-wrapper" id="envelopeWrapper">
+              <!-- Letter Paper Inside -->
+              <article
+                class="letter-paper"
+                id="letterPaper"
+                aria-label="Personal birthday letter"
+              >
+                <div class="letter-paper-decor" aria-hidden="true">
+                  <span>🎀</span>
+                  <span class="letter-stamp">POSTAGE 💖 100% LOVE</span>
+                  <span>🍒</span>
+                </div>
+                <h3 class="letter-greeting" id="letterGreeting">
+                  My Sweetest Favorite Person,
+                </h3>
+                <div class="letter-body" id="letterBody"></div>
+                <p class="letter-signature" id="letterSignature">
+                  Forever yours, With all my love 🎀
+                </p>
+              </article>
+
+              <!-- Envelope Body & Animated Flap -->
+              <div
+                class="envelope-pocket"
+                id="envelopeHitArea"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+                aria-label="Open or close birthday envelope"
+              >
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front-left"></div>
+                <div class="envelope-front-right"></div>
+                <div class="envelope-front-bottom"></div>
+                <div class="envelope-seal" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" width="54" height="54">
+                    <circle
+                      cx="32"
+                      cy="32"
+                      r="26"
+                      fill="#FF4778"
+                      stroke="#FFFDF9"
+                      stroke-width="3"
+                    />
+                    <path
+                      d="M32 32 C22 20, 10 22, 12 32 C10 42, 22 44, 32 32 Z"
+                      fill="#FFE6F0"
+                    />
+                    <path
+                      d="M32 32 C42 20, 54 22, 52 32 C54 42, 42 44, 32 32 Z"
+                      fill="#FFE6F0"
+                    />
+                    <circle cx="32" cy="32" r="5" fill="#FFD166" />
+                  </svg>
+                  <span class="seal-prompt">Tap to Open</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="envelope-controls">
+              <button
+                id="toggleEnvelopeBtn"
+                class="pill-btn pill-btn-primary"
+                type="button"
+              >
+                💌 Open Envelope
+              </button>
+              <button
+                id="editLetterBtn"
+                class="pill-btn pill-btn-soft"
+                type="button"
+              >
+                ✏️ Edit Letter
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>📸</span><span>🎀</span><span>💕</span><span>🌸</span
+        ><span>✨</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 3: OUR MEMORIES – PHOTO GALLERY
+         ========================================== -->
+      <section id="memories" class="section gallery-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow"
+              >📸 Scrapbook Polaroids &amp; Sweet Moments</span
+            >
+            <h2 class="section-title">Our Memories – Photo Gallery</h2>
+            <p class="section-desc">
+              Upload unlimited photos from your device, create albums, switch
+              aesthetic layouts, add cute stickers &amp; captions, and rearrange
+              every memory!
+            </p>
+          </div>
+
+          <!-- Upload Dropzone & Action Bar -->
+          <div
+            class="upload-dropzone"
+            id="photoDropZone"
+            tabindex="0"
+            role="button"
+            aria-label="Upload photos by clicking or dragging files here"
+          >
+            <input
+              type="file"
+              id="photoUploadInput"
+              accept="image/*"
+              multiple
+              hidden
+            />
+            <div class="dropzone-content">
+              <span class="dropzone-icon" aria-hidden="true">📷🎀</span>
+              <div>
+                <strong
+                  >Drop your favorite photos here or click to upload!</strong
+                >
+                <p>
+                  Upload multiple photos at once • Saved safely in your browser
+                  scrapbook
+                </p>
+              </div>
+              <button
+                id="triggerPhotoUploadBtn"
+                class="pill-btn pill-btn-primary"
+                type="button"
+              >
+                ➕ Upload Photos
+              </button>
+            </div>
+          </div>
+
+          <!-- Gallery Controls: Albums + Layout Switcher -->
+          <div class="gallery-toolbar">
+            <div class="album-bar">
+              <div
+                class="album-tabs"
+                id="photoAlbumTabs"
+                role="tablist"
+                aria-label="Photo albums"
+              ></div>
+              <button id="addPhotoAlbumBtn" class="mini-pill-btn" type="button">
+                ➕ New Album
+              </button>
+              <button
+                id="renamePhotoAlbumBtn"
+                class="mini-pill-btn hidden"
+                type="button"
+                title="Rename active album"
+              >
+                ✏️
+              </button>
+              <button
+                id="deletePhotoAlbumBtn"
+                class="mini-pill-btn mini-pill-danger hidden"
+                type="button"
+                title="Delete active album"
+              >
+                🗑️
+              </button>
+            </div>
+
+            <div
+              class="layout-switcher"
+              role="group"
+              aria-label="Gallery layout style"
+            >
+              <button
+                class="layout-btn active"
+                data-layout="polaroid"
+                type="button"
+              >
+                📷 Polaroid
+              </button>
+              <button class="layout-btn" data-layout="grid" type="button">
+                ✨ Grid
+              </button>
+              <button class="layout-btn" data-layout="masonry" type="button">
+                📌 Pinterest
+              </button>
+              <button class="layout-btn" data-layout="scrapbook" type="button">
+                📓 Scrapbook
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-meta-row">
+            <span id="photoCountLabel" class="count-pill">0 photos</span>
+            <button id="openSlideshowBtn" class="mini-pill-btn" type="button">
+              ▶ Full-Screen Slideshow
+            </button>
+          </div>
+
+          <!-- Photo Grid -->
+          <div
+            id="photoGalleryGrid"
+            class="photo-gallery layout-polaroid"
+          ></div>
+
+          <!-- Empty State -->
+          <div id="photoEmptyState" class="empty-state hidden">
+            <span class="empty-icon">🌸📷</span>
+            <h3>No photos in this album yet!</h3>
+            <p>
+              Click "Upload Photos" above to add your favorite pictures and
+              decorate them with cute stickers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>🎬</span><span>🍓</span><span>💖</span><span>🎀</span
+        ><span>✨</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 4: OUR VIDEOS – SPECIAL VIDEO GALLERY
+         ========================================== -->
+      <section id="videos" class="section videos-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow"
+              >🎬 Cute Pink Cinema &amp; Video Memories</span
+            >
+            <h2 class="section-title">Our Videos – Special Video Gallery</h2>
+            <p class="section-desc">
+              Upload your own videos from your device, add YouTube or external
+              video links, customize cute pink thumbnails, and watch in our
+              full-screen pink theater!
+            </p>
+          </div>
+
+          <!-- Video Upload & Link Bar -->
+          <div
+            class="upload-dropzone video-dropzone"
+            id="videoDropZone"
+            tabindex="0"
+            role="button"
+            aria-label="Upload videos by clicking or dragging video files here"
+          >
+            <input
+              type="file"
+              id="videoUploadInput"
+              accept="video/*"
+              multiple
+              hidden
+            />
+            <div class="dropzone-content">
+              <span class="dropzone-icon" aria-hidden="true">🎥💗</span>
+              <div>
+                <strong
+                  >Drop videos here or upload multiple clips at once!</strong
+                >
+                <p>
+                  MP4, MOV, WebM from your device • Or attach YouTube &amp;
+                  external video links
+                </p>
+              </div>
+              <div class="dropzone-btn-group">
+                <button
+                  id="triggerVideoUploadBtn"
+                  class="pill-btn pill-btn-primary"
+                  type="button"
+                >
+                  🎬 Upload Videos
+                </button>
+                <button
+                  id="addVideoLinkBtn"
+                  class="pill-btn pill-btn-soft"
+                  type="button"
+                >
+                  🔗 Add YouTube / Link
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Categories Toolbar -->
+          <div class="gallery-toolbar">
+            <div class="album-bar">
+              <div
+                class="album-tabs"
+                id="videoCategoryTabs"
+                role="tablist"
+                aria-label="Video categories"
+              ></div>
+              <button id="addVideoCatBtn" class="mini-pill-btn" type="button">
+                ➕ New Category
+              </button>
+              <button
+                id="renameVideoCatBtn"
+                class="mini-pill-btn hidden"
+                type="button"
+                title="Rename active category"
+              >
+                ✏️
+              </button>
+              <button
+                id="deleteVideoCatBtn"
+                class="mini-pill-btn mini-pill-danger hidden"
+                type="button"
+                title="Delete active category"
+              >
+                🗑️
+              </button>
+            </div>
+            <span id="videoCountLabel" class="count-pill">0 videos</span>
+          </div>
+
+          <!-- Video Cards Grid -->
+          <div id="videoGalleryGrid" class="video-gallery-grid"></div>
+
+          <!-- Video Empty State -->
+          <div id="videoEmptyState" class="empty-state hidden">
+            <span class="empty-icon">🎀🎬</span>
+            <h3>No videos in this category yet!</h3>
+            <p>
+              Upload videos from your device or paste a YouTube link to build
+              your special video collection.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>🎵</span><span>🎀</span><span>☁️</span><span>💖</span
+        ><span>✨</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 5: DREAMY MUSIC BOX
+         ========================================== -->
+      <section id="music" class="section music-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">🎵 Soundtrack Of Our Memories</span>
+            <h2 class="section-title">Cute Pink Music Box</h2>
+            <p class="section-desc">
+              Listen to our dreamy built-in birthday chimes or upload your
+              favorite songs &amp; voice messages right into the playlist!
+            </p>
+          </div>
+
+          <div class="music-box-card scrapbook-card">
+            <div class="vinyl-showcase">
+              <div class="vinyl-disc" id="mainVinylDisc">
+                <div class="vinyl-grooves"></div>
+                <div class="vinyl-label">
+                  <span>🎀</span>
+                </div>
+              </div>
+              <div class="music-now-playing">
+                <span class="now-playing-badge">Now Playing</span>
+                <h3 id="musicTrackTitle">Happy Birthday Music Box 🎂</h3>
+                <p id="musicTrackSubtitle">Built-in Dreamy Chime</p>
+                <div class="music-progress-wrap">
+                  <input
+                    type="range"
+                    id="musicSeekBar"
+                    min="0"
+                    max="100"
+                    value="0"
+                    aria-label="Audio progress"
+                  />
+                  <div class="music-time-row">
+                    <span id="musicCurrentTime">0:00</span>
+                    <span id="musicDuration">0:00</span>
+                  </div>
+                </div>
+                <div class="music-controls">
+                  <button
+                    id="musicPrevBtn"
+                    class="circle-icon-btn"
+                    type="button"
+                    aria-label="Previous track"
+                  >
+                    ⏮
+                  </button>
+                  <button
+                    id="musicPlayBtn"
+                    class="pill-btn pill-btn-primary music-play-main"
+                    type="button"
+                  >
+                    ▶ Play Music
+                  </button>
+                  <button
+                    id="musicNextBtn"
+                    class="circle-icon-btn"
+                    type="button"
+                    aria-label="Next track"
+                  >
+                    ⏭
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="playlist-panel">
+              <div class="playlist-header">
+                <h4>🎀 Birthday Playlist</h4>
+                <input
+                  type="file"
+                  id="audioUploadInput"
+                  accept="audio/*"
+                  multiple
+                  hidden
+                />
+                <div class="playlist-btn-group">
+                  <button
+                    id="addStreamingMusicBtn"
+                    class="mini-pill-btn"
+                    type="button"
+                  >
+                    🎧 Add Spotify / Apple Music
+                  </button>
+                  <button
+                    id="triggerAudioUploadBtn"
+                    class="mini-pill-btn"
+                    type="button"
+                  >
+                    ➕ Upload Audio
+                  </button>
+                </div>
+              </div>
+              <div
+                id="streamingEmbedContainer"
+                class="streaming-embed-container hidden"
+              ></div>
+              <ul id="musicPlaylist" class="music-playlist"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>💌</span><span>🌸</span><span>🎀</span><span>🍓</span
+        ><span>✨</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 6: LOVE NOTES & WISHES WALL
+         ========================================== -->
+      <section id="notes" class="section notes-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow"
+              >✨ Sweet Sticky Notes &amp; Reasons I Adore You</span
+            >
+            <h2 class="section-title">Personal Birthday Wishes Wall</h2>
+            <p class="section-desc">
+              Pin cute pastel notes, favorite inside jokes, and little love
+              reminders all over your digital scrapbook board!
+            </p>
+          </div>
+
+          <div class="notes-toolbar">
+            <button
+              id="addNoteBtn"
+              class="pill-btn pill-btn-primary"
+              type="button"
+            >
+              💌 Pin a New Note
+            </button>
+          </div>
+
+          <div id="notesGrid" class="notes-grid"></div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>📷</span><span>🎀</span><span>📍</span><span>💖</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 7: KAWAII PHOTO BOOTH
+         ========================================== -->
+      <section id="photobooth" class="section photobooth-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">📷 Instant Polaroid Maker</span>
+            <h2 class="section-title">Kawaii Photo Booth</h2>
+            <p class="section-desc">
+              Snap a live selfie or pick any photo, add a cute pink frame, and
+              save it straight into Our Memories!
+            </p>
+          </div>
+
+          <div class="photobooth-card scrapbook-card">
+            <div class="booth-stage">
+              <div class="booth-preview-box">
+                <video
+                  id="boothVideo"
+                  autoplay
+                  playsinline
+                  muted
+                  class="hidden"
+                ></video>
+                <canvas id="boothCanvas" width="640" height="720"></canvas>
+              </div>
+              <div class="booth-controls">
+                <button
+                  id="boothStartCamBtn"
+                  class="pill-btn pill-btn-soft"
+                  type="button"
+                >
+                  📷 Start Camera
+                </button>
+                <button
+                  id="boothSnapBtn"
+                  class="pill-btn pill-btn-primary hidden"
+                  type="button"
+                >
+                  📸 Take Photo
+                </button>
+                <input
+                  type="file"
+                  id="boothFileInput"
+                  accept="image/*"
+                  hidden
+                />
+                <button
+                  id="boothPickFileBtn"
+                  class="pill-btn pill-btn-outline"
+                  type="button"
+                >
+                  🖼️ Pick Photo
+                </button>
+              </div>
+            </div>
+
+            <div class="booth-options">
+              <label class="field-label">
+                Frame Style
+                <select id="boothFrameSelect" class="kawaii-input">
+                  <option value="bow">🎀 Pink Bow Polaroid</option>
+                  <option value="strawberry">🍓 Strawberry Blush</option>
+                  <option value="minimal">🌸 Clean Soft Blush</option>
+                  <option value="classic">🤍 Classic Cream</option>
+                </select>
+              </label>
+              <label class="field-label">
+                Polaroid Caption
+                <input
+                  type="text"
+                  id="boothCaptionInput"
+                  class="kawaii-input"
+                  maxlength="50"
+                  placeholder="Birthday Selfie 🎀"
+                />
+              </label>
+              <div class="booth-save-actions">
+                <button
+                  id="boothSaveGalleryBtn"
+                  class="pill-btn pill-btn-primary"
+                  type="button"
+                  disabled
+                >
+                  💾 Save to Our Memories
+                </button>
+                <button
+                  id="boothDownloadBtn"
+                  class="pill-btn pill-btn-soft"
+                  type="button"
+                  disabled
+                >
+                  ⬇️ Download PNG
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon-divider" aria-hidden="true">
+        <span>📍</span><span>🌸</span><span>🎀</span><span>💕</span>
+      </div>
+
+      <!-- ==========================================
+         SECTION 8: PLACES WE'VE BEEN
+         ========================================== -->
+      <section id="places" class="section places-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">📍 Our Favorite Spots</span>
+            <h2 class="section-title">Places We've Met &amp; Visited</h2>
+            <p class="section-desc">
+              Pin the cafes, cities, and special spots that mean the most to us.
+            </p>
+          </div>
+
+          <div class="notes-toolbar">
+            <button
+              id="addPlaceBtn"
+              class="pill-btn pill-btn-primary"
+              type="button"
+            >
+              📍 Add a Place
+            </button>
+          </div>
+
+          <div id="placesGrid" class="places-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Made with endless pink sparkles &amp; love for
+          <span id="footerRecipientName">Sweetheart</span> 🎀
+        </p>
+        <p class="footer-sub">
+          Everything you upload &amp; customize stays saved right in your
+          browser • Backup anytime in ⚙️ Setup
+        </p>
+        <a href="#welcome" class="mini-pill-btn">⬆️ Back to Top</a>
+      </div>
+    </footer>
+
+    <!-- Floating Mini Music Player -->
+    <aside
+      id="floatingPlayer"
+      class="floating-player"
+      aria-label="Mini music player"
+    >
+      <button
+        id="floatingToggleBtn"
+        class="floating-vinyl-btn"
+        type="button"
+        title="Toggle mini player"
+      >
+        <span class="mini-vinyl" id="miniVinylIcon">🎵</span>
+      </button>
+      <div class="floating-player-body" id="floatingPlayerBody">
+        <div class="floating-track-info">
+          <strong id="floatingTrackTitle">Happy Birthday Chime</strong>
+          <span id="floatingTrackState">Paused</span>
+        </div>
+        <div class="floating-controls">
+          <button
+            id="floatingPlayBtn"
+            class="mini-circle-btn"
+            type="button"
+            aria-label="Play or pause"
+          >
+            ▶
+          </button>
+          <button
+            id="floatingNextBtn"
+            class="mini-circle-btn"
+            type="button"
+            aria-label="Next song"
+          >
+            ⏭
+          </button>
+          <button
+            id="floatingCollapseBtn"
+            class="mini-circle-btn"
+            type="button"
+            aria-label="Minimize player"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==========================================
+       MODALS
+       ========================================== -->
+
+    <!-- Photo Edit Modal -->
+    <div
+      id="photoEditModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="photoModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="photoEditModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="photoModalTitle" class="modal-title">🎀 Customize Memory</h3>
+        <form id="photoEditForm" class="modal-form">
+          <div class="modal-preview-row">
+            <img
+              id="editPhotoPreview"
+              src=""
+              alt="Preview"
+              class="edit-media-preview"
+            />
+            <div class="replace-media-col">
+              <input
+                type="file"
+                id="replacePhotoInput"
+                accept="image/*"
+                hidden
+              />
+              <button
+                type="button"
+                id="triggerReplacePhotoBtn"
+                class="pill-btn pill-btn-soft"
+              >
+                🔄 Replace Photo
+              </button>
+              <small
+                >Upload a new picture from your device to swap this
+                memory</small
+              >
+            </div>
+          </div>
+
+          <label class="field-label">
+            Caption / Title
+            <input
+              type="text"
+              id="editPhotoCaption"
+              class="kawaii-input"
+              maxlength="100"
+              placeholder="Our cutest memory..."
+              required
+            />
+          </label>
+
+          <div class="field-row-2">
+            <label class="field-label">
+              Date / Memory Label
+              <input
+                type="text"
+                id="editPhotoDate"
+                class="kawaii-input"
+                maxlength="40"
+                placeholder="e.g., Dec 16, 2026"
+              />
+            </label>
+            <label class="field-label">
+              Album
+              <select id="editPhotoAlbum" class="kawaii-input"></select>
+            </label>
+          </div>
+
+          <label class="field-label">
+            Personal Description / Story
+            <textarea
+              id="editPhotoDesc"
+              class="kawaii-textarea"
+              rows="3"
+              placeholder="Write what happened in this moment..."
+            ></textarea>
+          </label>
+
+          <div class="field-row-2">
+            <label class="field-label">
+              Cute Sticker Charm
+              <select id="editPhotoSticker" class="kawaii-input">
+                <option value="bow">🎀 Pink Bow</option>
+                <option value="heart">💗 Sweet Heart</option>
+                <option value="cherry">🍒 Cute Cherries</option>
+                <option value="kitty">🐱 Kawaii Kitty</option>
+                <option value="sparkle">✨ Sparkle Stars</option>
+                <option value="flower">🌸 Sakura Blossom</option>
+                <option value="strawberry">🍓 Strawberry</option>
+                <option value="crown">👑 Princess Crown</option>
+                <option value="none">None</option>
+              </select>
+            </label>
+            <label class="field-label">
+              Decorative Frame Style
+              <select id="editPhotoFrame" class="kawaii-input">
+                <option value="classic">Classic Cream Polaroid</option>
+                <option value="gingham">Pastel Pink Gingham</option>
+                <option value="lace">Scalloped Lace Blush</option>
+                <option value="ribbon">Cherry Ribbon Border</option>
+                <option value="dream">Dreamy Cloud Glow</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="modal-actions">
+            <button
+              type="button"
+              id="deletePhotoInsideModalBtn"
+              class="pill-btn pill-btn-danger"
+            >
+              🗑️ Delete
+            </button>
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💾 Save Changes
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Photo Fullscreen Slideshow Lightbox -->
+    <div
+      id="photoLightbox"
+      class="lightbox-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Full screen photo slideshow"
+    >
+      <div class="lightbox-topbar">
+        <span id="lightboxCounter" class="lightbox-counter">1 / 1</span>
+        <div class="lightbox-top-actions">
+          <button
+            id="lightboxSlideshowBtn"
+            class="pill-btn pill-btn-soft"
+            type="button"
+          >
+            ▶ Auto Slideshow
+          </button>
+          <button
+            id="lightboxEditBtn"
+            class="pill-btn pill-btn-soft"
+            type="button"
+          >
+            ✏️ Edit
+          </button>
+          <button
+            id="lightboxCloseBtn"
+            class="modal-close-btn static-close"
+            type="button"
+            aria-label="Close slideshow"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage">
+        <button
+          id="lightboxPrevBtn"
+          class="lightbox-nav-btn prev"
+          type="button"
+          aria-label="Previous photo"
+        >
+          ‹
+        </button>
+        <div class="lightbox-frame" id="lightboxFrameCard">
+          <div id="lightboxStickerBadge" class="lightbox-sticker"></div>
+          <img id="lightboxImg" src="" alt="" />
+          <div class="lightbox-caption-card">
+            <div class="lightbox-title-row">
+              <h3 id="lightboxCaption"></h3>
+              <span id="lightboxDate" class="date-badge"></span>
+            </div>
+            <p id="lightboxDesc"></p>
+          </div>
+        </div>
+        <button
+          id="lightboxNextBtn"
+          class="lightbox-nav-btn next"
+          type="button"
+          aria-label="Next photo"
+        >
+          ›
+        </button>
+      </div>
+    </div>
+
+    <!-- Video Add Link / Edit Modal -->
+    <div
+      id="videoModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="videoModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="videoModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="videoModalTitle" class="modal-title">
+          🎬 Add / Customize Video
+        </h3>
+        <form id="videoForm" class="modal-form">
+          <div id="videoSourceUrlGroup">
+            <label class="field-label">
+              YouTube or Direct Video Link (.mp4 / .webm)
+              <input
+                type="url"
+                id="editVideoUrl"
+                class="kawaii-input"
+                placeholder="https://www.youtube.com/watch?v=... or https://.../clip.mp4"
+              />
+            </label>
+          </div>
+
+          <div class="modal-preview-row" id="videoEditPreviewRow">
+            <img
+              id="editVideoThumbPreview"
+              src=""
+              alt="Video thumbnail"
+              class="edit-media-preview"
+            />
+            <div class="replace-media-col">
+              <input
+                type="file"
+                id="customVideoThumbInput"
+                accept="image/*"
+                hidden
+              />
+              <button
+                type="button"
+                id="triggerCustomThumbBtn"
+                class="pill-btn pill-btn-soft"
+              >
+                🖼️ Upload Custom Thumbnail
+              </button>
+              <input
+                type="file"
+                id="replaceVideoFileInput"
+                accept="video/*"
+                hidden
+              />
+              <button
+                type="button"
+                id="triggerReplaceVideoBtn"
+                class="pill-btn pill-btn-outline hidden"
+              >
+                🔄 Replace Video File
+              </button>
+            </div>
+          </div>
+
+          <label class="field-label">
+            Video Title
+            <input
+              type="text"
+              id="editVideoTitle"
+              class="kawaii-input"
+              maxlength="90"
+              placeholder="Birthday Surprise Clip 🎀"
+              required
+            />
+          </label>
+
+          <div class="field-row-2">
+            <label class="field-label">
+              Short Caption / Tagline
+              <input
+                type="text"
+                id="editVideoCaption"
+                class="kawaii-input"
+                maxlength="80"
+                placeholder="So many laughs!"
+              />
+            </label>
+            <label class="field-label">
+              Category / Album
+              <select id="editVideoCategory" class="kawaii-input"></select>
+            </label>
+          </div>
+
+          <div class="field-row-2">
+            <label class="field-label">
+              Date
+              <input
+                type="text"
+                id="editVideoDate"
+                class="kawaii-input"
+                maxlength="40"
+                placeholder="Dec 16, 2026"
+              />
+            </label>
+            <label class="field-label">
+              Pink Frame Style
+              <select id="editVideoTheme" class="kawaii-input">
+                <option value="rose">🎀 Sweet Pink Bow Frame</option>
+                <option value="cinema">💖 Velvet Pink Cinema</option>
+                <option value="strawberry">🍓 Strawberry Milkshake</option>
+                <option value="sparkle">✨ Dreamy Starlight</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field-label">
+            Description
+            <textarea
+              id="editVideoDesc"
+              class="kawaii-textarea"
+              rows="3"
+              placeholder="Tell the story behind this video..."
+            ></textarea>
+          </label>
+
+          <div class="modal-actions">
+            <button
+              type="button"
+              id="deleteVideoInsideModalBtn"
+              class="pill-btn pill-btn-danger hidden"
+            >
+              🗑️ Delete
+            </button>
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💾 Save Video
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Full-Screen Pink Video Theater Modal -->
+    <div
+      id="videoLightbox"
+      class="lightbox-backdrop video-theater-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Full screen video player"
+    >
+      <div class="lightbox-topbar">
+        <span id="videoTheaterCategory" class="lightbox-counter"
+          >🎬 Special Video</span
+        >
+        <div class="lightbox-top-actions">
+          <button
+            id="videoFullscreenBtn"
+            class="pill-btn pill-btn-soft"
+            type="button"
+          >
+            ⛶ Full Screen
+          </button>
+          <button
+            id="videoTheaterEditBtn"
+            class="pill-btn pill-btn-soft"
+            type="button"
+          >
+            ✏️ Edit
+          </button>
+          <button
+            id="videoTheaterCloseBtn"
+            class="modal-close-btn static-close"
+            type="button"
+            aria-label="Close video player"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="video-theater-stage">
+        <button
+          id="videoPrevBtn"
+          class="lightbox-nav-btn prev"
+          type="button"
+          aria-label="Previous video"
+        >
+          ‹
+        </button>
+        <div class="video-theater-card" id="videoTheaterCard">
+          <div class="video-player-container" id="videoPlayerContainer"></div>
+          <div class="video-theater-meta">
+            <div class="lightbox-title-row">
+              <h3 id="videoTheaterTitle"></h3>
+              <span id="videoTheaterDate" class="date-badge"></span>
+            </div>
+            <p class="video-theater-caption" id="videoTheaterCaption"></p>
+            <p class="video-theater-desc" id="videoTheaterDesc"></p>
+          </div>
+        </div>
+        <button
+          id="videoNextBtn"
+          class="lightbox-nav-btn next"
+          type="button"
+          aria-label="Next video"
+        >
+          ›
+        </button>
+      </div>
+    </div>
+
+    <!-- Streaming Music Link Modal (Spotify / Apple Music) -->
+    <div
+      id="musicLinkModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="musicLinkModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="musicLinkModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="musicLinkModalTitle" class="modal-title">
+          🎧 Add Spotify or Apple Music
+        </h3>
+        <form id="musicLinkForm" class="modal-form">
+          <label class="field-label">
+            Spotify or Apple Music Link
+            <input
+              type="url"
+              id="inputStreamingUrl"
+              class="kawaii-input"
+              placeholder="https://open.spotify.com/track/... or https://music.apple.com/..."
+              required
+            />
+          </label>
+          <label class="field-label">
+            Custom Track / Playlist Name (Optional)
+            <input
+              type="text"
+              id="inputStreamingTitle"
+              class="kawaii-input"
+              maxlength="80"
+              placeholder="Our Favorite Song 💕"
+            />
+          </label>
+          <div class="modal-actions">
+            <button type="submit" class="pill-btn pill-btn-primary">
+              🎀 Add to Playlist
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Audio Clip Range Modal (Start / End Time for Uploaded Songs) -->
+    <div
+      id="musicClipModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="musicClipModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="musicClipModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="musicClipModalTitle" class="modal-title">
+          ✂️ Play Specific Part of Song
+        </h3>
+        <form id="musicClipForm" class="modal-form">
+          <div class="field-row-2">
+            <label class="field-label">
+              Start Time (mm:ss or seconds)
+              <input
+                type="text"
+                id="inputClipStart"
+                class="kawaii-input"
+                placeholder="0:00"
+              />
+            </label>
+            <label class="field-label">
+              End Time (optional, mm:ss)
+              <input
+                type="text"
+                id="inputClipEnd"
+                class="kawaii-input"
+                placeholder="Full song"
+              />
+            </label>
+          </div>
+          <div class="modal-actions">
+            <button
+              type="button"
+              id="clearClipBtn"
+              class="pill-btn pill-btn-outline"
+            >
+              Reset Full Song
+            </button>
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💾 Save Song Clip
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Place Add/Edit Modal -->
+    <div
+      id="placeModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="placeModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="placeModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="placeModalTitle" class="modal-title">📍 Add a Special Place</h3>
+        <form id="placeForm" class="modal-form">
+          <label class="field-label">
+            Place Name
+            <input
+              type="text"
+              id="inputPlaceName"
+              class="kawaii-input"
+              maxlength="60"
+              placeholder="Our Favorite Cafe ☕"
+              required
+            />
+          </label>
+          <div class="field-row-2">
+            <label class="field-label">
+              Date / When
+              <input
+                type="text"
+                id="inputPlaceDate"
+                class="kawaii-input"
+                maxlength="40"
+                placeholder="First Met • 2024"
+              />
+            </label>
+            <label class="field-label">
+              Tag / Vibe
+              <input
+                type="text"
+                id="inputPlaceTag"
+                class="kawaii-input"
+                maxlength="30"
+                placeholder="☕ Coffee Date"
+              />
+            </label>
+          </div>
+          <label class="field-label">
+            Memory / Story
+            <textarea
+              id="inputPlaceMemory"
+              class="kawaii-textarea"
+              rows="3"
+              maxlength="300"
+              placeholder="What happened here..."
+              required
+            ></textarea>
+          </label>
+          <div class="modal-preview-row">
+            <img
+              id="placePhotoPreview"
+              src=""
+              alt="Place preview"
+              class="edit-media-preview"
+            />
+            <div class="replace-media-col">
+              <input type="file" id="placePhotoInput" accept="image/*" hidden />
+              <button
+                type="button"
+                id="triggerPlacePhotoBtn"
+                class="pill-btn pill-btn-soft"
+              >
+                🖼️ Upload Place Photo
+              </button>
+              <small>Optional photo of this spot</small>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button
+              type="button"
+              id="deletePlaceInsideBtn"
+              class="pill-btn pill-btn-danger hidden"
+            >
+              🗑️ Delete
+            </button>
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💾 Save Place
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Letter Edit Modal -->
+    <div
+      id="letterEditModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letterModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="letterEditModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="letterModalTitle" class="modal-title">
+          💌 Customize Birthday Letter
+        </h3>
+        <form id="letterEditForm" class="modal-form">
+          <label class="field-label">
+            Greeting
+            <input
+              type="text"
+              id="inputLetterGreeting"
+              class="kawaii-input"
+              maxlength="80"
+              required
+            />
+          </label>
+          <label class="field-label">
+            Your Heartfelt Birthday Letter
+            <textarea
+              id="inputLetterBody"
+              class="kawaii-textarea"
+              rows="8"
+              required
+            ></textarea>
+          </label>
+          <label class="field-label">
+            Signature
+            <input
+              type="text"
+              id="inputLetterSignature"
+              class="kawaii-input"
+              maxlength="80"
+              required
+            />
+          </label>
+          <div class="modal-actions">
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💖 Save Letter
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Love Note Modal -->
+    <div
+      id="noteModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="noteModalTitle"
+    >
+      <div class="modal-card scrapbook-modal">
+        <button
+          class="modal-close-btn"
+          data-close-modal="noteModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="noteModalTitle" class="modal-title">✨ Pin a Cute Love Note</h3>
+        <form id="noteForm" class="modal-form">
+          <label class="field-label">
+            Note Title
+            <input
+              type="text"
+              id="inputNoteTitle"
+              class="kawaii-input"
+              maxlength="60"
+              placeholder="100% My Favorite Person"
+              required
+            />
+          </label>
+          <label class="field-label">
+            Message
+            <textarea
+              id="inputNoteBody"
+              class="kawaii-textarea"
+              rows="4"
+              maxlength="350"
+              placeholder="Write something sweet..."
+              required
+            ></textarea>
+          </label>
+          <div class="field-row-2">
+            <label class="field-label">
+              Paper Style
+              <select id="inputNotePaper" class="kawaii-input">
+                <option value="blush">🌸 Blush Pink</option>
+                <option value="cream">🍦 Warm Cream</option>
+                <option value="gingham">🎀 Pink Gingham</option>
+                <option value="lavender">🔮 Pastel Lavender</option>
+                <option value="berry">🍓 Strawberry Cream</option>
+              </select>
+            </label>
+            <label class="field-label">
+              Sticker Charm
+              <select id="inputNoteSticker" class="kawaii-input">
+                <option value="bow">🎀 Pink Bow</option>
+                <option value="heart">💗 Heart</option>
+                <option value="cherry">🍒 Cherries</option>
+                <option value="kitty">🐱 Kitty</option>
+                <option value="sparkle">✨ Sparkles</option>
+                <option value="flower">🌸 Flower</option>
+                <option value="strawberry">🍓 Strawberry</option>
+              </select>
+            </label>
+          </div>
+          <label class="field-label">
+            From / Tag
+            <input
+              type="text"
+              id="inputNoteAuthor"
+              class="kawaii-input"
+              maxlength="40"
+              placeholder="With Love 💕"
+            />
+          </label>
+          <div class="modal-actions">
+            <button
+              type="button"
+              id="deleteNoteInsideBtn"
+              class="pill-btn pill-btn-danger hidden"
+            >
+              🗑️ Delete
+            </button>
+            <button type="submit" class="pill-btn pill-btn-primary">
+              📌 Pin Note
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Settings, Personalizer & Backup Modal -->
+    <div
+      id="settingsModal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="settingsModalTitle"
+    >
+      <div class="modal-card scrapbook-modal modal-wide">
+        <button
+          class="modal-close-btn"
+          data-close-modal="settingsModal"
+          type="button"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+        <h3 id="settingsModalTitle" class="modal-title">
+          ⚙️ Personalize &amp; Backup Scrapbook
+        </h3>
+
+        <form id="settingsForm" class="modal-form">
+          <div class="field-row-2">
+            <label class="field-label">
+              Birthday Person's Name
+              <input
+                type="text"
+                id="setRecipientName"
+                class="kawaii-input"
+                maxlength="40"
+                required
+              />
+            </label>
+            <label class="field-label">
+              Target Birthday Date &amp; Time
+              <input
+                type="datetime-local"
+                id="setBirthdayDate"
+                class="kawaii-input"
+              />
+            </label>
+          </div>
+
+          <label class="field-label">
+            Big Welcome Heading
+            <input
+              type="text"
+              id="setHeroTitle"
+              class="kawaii-input"
+              maxlength="90"
+              required
+            />
+          </label>
+
+          <label class="field-label">
+            Welcome Message
+            <textarea
+              id="setHeroMessage"
+              class="kawaii-textarea"
+              rows="3"
+              required
+            ></textarea>
+          </label>
+
+          <div class="settings-toggles">
+            <label class="switch-row">
+              <input type="checkbox" id="setCursorSparkles" checked />
+              <span>✨ Cute Sparkle &amp; Heart Cursor Trail</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="setFloatingAmbient" checked />
+              <span>💗 Floating Hearts &amp; Bows Background</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="setForceCelebration" />
+              <span>🎉 Force Birthday Celebration Mode (Skip Countdown)</span>
+            </label>
+          </div>
+
+          <div class="modal-preview-row">
+            <div class="replace-media-col">
+              <input type="file" id="setBgPhotoInput" accept="image/*" hidden />
+              <div class="dropzone-btn-group">
+                <button
+                  type="button"
+                  id="triggerBgPhotoBtn"
+                  class="pill-btn pill-btn-soft"
+                >
+                  🖼️ Set Background Photo
+                </button>
+                <button
+                  type="button"
+                  id="clearBgPhotoBtn"
+                  class="pill-btn pill-btn-outline hidden"
+                >
+                  ✕ Remove Background
+                </button>
+              </div>
+              <div class="field-row-2" id="bgCropControls">
+                <label class="field-label">
+                  Image Fit
+                  <select id="setBgFit" class="kawaii-input">
+                    <option value="cover">Fill Screen (Crop)</option>
+                    <option value="contain">Show Full Image (No Crop)</option>
+                  </select>
+                </label>
+                <label class="field-label">
+                  Crop / Focus Position
+                  <select id="setBgPosition" class="kawaii-input">
+                    <option value="center center">Center</option>
+                    <option value="center top">Top (Keep Faces)</option>
+                    <option value="center bottom">Bottom</option>
+                    <option value="left center">Left</option>
+                    <option value="right center">Right</option>
+                  </select>
+                </label>
+              </div>
+              <small
+                >Upload any photo to use as a soft, readable website
+                background</small
+              >
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="submit" class="pill-btn pill-btn-primary">
+              💾 Save Welcome &amp; Theme
+            </button>
+          </div>
+        </form>
+
+        <hr class="modal-divider" />
+
+        <div class="backup-panel">
+          <h4>🎁 Save, Share &amp; Restore Scrapbook</h4>
+          <p class="backup-hint">
+            Export your entire customized scrapbook (messages, albums, photos,
+            notes, music &amp; optional videos) into a single file, or import
+            one anytime!
+          </p>
+          <label class="switch-row small-check">
+            <input type="checkbox" id="exportIncludeVideos" />
+            <span
+              >Include uploaded video files in export (may produce a larger
+              file)</span
+            >
+          </label>
+          <div class="backup-actions">
+            <button
+              id="exportBackupBtn"
+              class="pill-btn pill-btn-soft"
+              type="button"
+            >
+              📤 Export Scrapbook (.json)
+            </button>
+            <input
+              type="file"
+              id="importBackupInput"
+              accept=".json,application/json"
+              hidden
+            />
+            <button
+              id="importBackupBtn"
+              class="pill-btn pill-btn-outline"
+              type="button"
+            >
+              📥 Import Scrapbook
+            </button>
+            <button
+              id="resetAllBtn"
+              class="pill-btn pill-btn-danger"
+              type="button"
+            >
+              🔄 Reset to Defaults
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts (regular defer scripts work on both http:// and file://) -->
+    <script defer src="js/illustrations.js"></script>
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/defaults.js"></script>
+    <script defer src="js/effects.js"></script>
+    <script defer src="js/music.js?v=2"></script>
+    <script defer src="js/gallery.js"></script>
+    <script defer src="js/videos.js"></script>
+    <script defer src="js/notes.js"></script>
+    <script defer src="js/photobooth.js"></script>
+    <script defer src="js/places.js"></script>
+    <script defer src="js/app.js?v=4"></script>
+  </body>
+</html>
